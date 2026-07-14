@@ -1,1 +1,1 @@
-# eurogulf-retail-hub
+EuroGulf Retail Hub is a production-grade retail analytics and data engineering platform serving EU (UK) and Saudi Arabia markets. It demonstrates the full modern data stack — raw CSV → DuckDB → dbt → Power BI + Grafana — built under 7 simulated production crises in a 7-day sprint. One platform, two regional deployments, engineered to survive real operational chaos.
